@@ -15,7 +15,7 @@
             "Cartoon",
             "Anime"
         ],
-        "version": 1,
+        "version": 2,
         "internalName": "MotPhim",
         "description": "MotPhim Vietnamese movie and TV provider",
         "url": "https://raw.githubusercontent.com/liaoliaofun/Cs3Film/refs/heads/main/MotPhim.cs3",
