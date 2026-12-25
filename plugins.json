@@ -20,5 +20,26 @@
         "description": "MotPhim Vietnamese movie and TV provider",
         "url": "https://raw.githubusercontent.com/liaoliaofun/Cs3Film/refs/heads/main/MotPhim.cs3",
         "name": "MotPhim"
-    }
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=vieflix.life&sz=%size%",
+        "fileHash": "sha256-5be21b99843eeaa5c36e11858cefd9e441336ea0f78ada3dcba4ad54f460d2b1",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/liaoliaofun/PluginsCS3",
+        "fileSize": 18171,
+        "status": 1,
+        "language": "vi",
+        "authors": [
+            "VIEFLIX Provider"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 1,
+        "internalName": "VIEFLIX",
+        "description": "VIEFLIX \u2013 phim Vietsub v\u00e0 thuy\u1ebft minh",
+        "url": "https://raw.githubusercontent.com/liaoliaofun/Cs3Film/refs/heads/main/VIEFLIX.cs3",
+        "name": "VIEFLIX"
+     }
 ]
