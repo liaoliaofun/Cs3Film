@@ -3,7 +3,7 @@
         "iconUrl": "https://www.google.com/s2/favicons?domain=motphimi.com&sz=%size%",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/liaoliaofun/PluginsCS3",
-        "fileSize": 20032,
+        "fileSize": 26180,
         "status": 1,
         "language": "vi",
         "authors": [
@@ -15,7 +15,7 @@
             "Cartoon",
             "Anime"
         ],
-        "version": 3,
+        "version": 6,
         "internalName": "MotPhim",
         "description": "MotPhim Vietnamese movie and TV provider",
         "url": "https://raw.githubusercontent.com/liaoliaofun/Cs3Film/refs/heads/main/MotPhim.cs3",
