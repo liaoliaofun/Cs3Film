@@ -22,23 +22,23 @@
         "name": "MotPhim"
     },
     {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=vieflix.life&sz=%size%",
+        "iconUrl": "https://www.google.com/s2/favicons?domain=phim.nguonc.com&sz=%size%",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/liaoliaofun/PluginsCS3",
         "fileSize": 43490,
         "status": 1,
         "language": "vi",
         "authors": [
-            "VIEFLIX Provider"
+            "NguonC Provider"
         ],
         "tvTypes": [
             "Movie",
             "TvSeries"
         ],
-        "version": 21,
-        "internalName": "VIEFLIX",
-        "description": "VIEFLIX \u2013 phim Vietsub v\u00e0 thuy\u1ebft minh",
-        "url": "https://raw.githubusercontent.com/liaoliaofun/Cs3Film/refs/heads/main/VIEFLIX.cs3",
-        "name": "VIEFLIX"
+        "version": 1,
+        "internalName": "NguonC",
+        "description": "Nguồn C \u2013 phim Vietsub v\u00e0 thuy\u1ebft minh",
+        "url": "https://raw.githubusercontent.com/liaoliaofun/Cs3Film/refs/heads/main/NguonC.cs3",
+        "name": "NguonC"
      }
 ]
