@@ -40,5 +40,25 @@
         "description": "Ngu\u1ed3n C - phim Vi\u1ec7t v\u00e0 StreamC direct resolver",
         "url": "https://raw.githubusercontent.com/liaoliaofun/Cs3Film/refs/heads/main/NguonC.cs3",
         "name": "NguonC"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=motchillcy.im&sz=%size%",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/liaoliaofun/PluginsCS3",
+        "fileSize": 21463,
+        "status": 1,
+        "language": "vi",
+        "authors": [
+            "motchill"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 1,
+        "internalName": "MotChillcyProvider",
+        "description": "MotChillcy movie and TV provider",
+        "url": "https://raw.githubusercontent.com/liaoliaofun/Cs3Film/refs/heads/main/MotChillcyProvider.cs3",
+        "name": "MotChillcyProvider"
     }
 ]
