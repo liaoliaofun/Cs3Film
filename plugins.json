@@ -35,7 +35,7 @@
             "Movie",
             "TvSeries"
         ],
-        "version": 10,
+        "version": 11,
         "internalName": "NguonC",
         "description": "Ngu\u1ed3n C - phim Vi\u1ec7t v\u00e0 StreamC direct resolver",
         "url": "https://raw.githubusercontent.com/liaoliaofun/Cs3Film/refs/heads/main/NguonC.cs3",
