@@ -25,7 +25,7 @@
         "iconUrl": "https://www.google.com/s2/favicons?domain=vieflix.life&sz=%size%",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/liaoliaofun/PluginsCS3",
-        "fileSize": 18171,
+        "fileSize": 43490,
         "status": 1,
         "language": "vi",
         "authors": [
@@ -35,7 +35,7 @@
             "Movie",
             "TvSeries"
         ],
-        "version": 14,
+        "version": 15,
         "internalName": "VIEFLIX",
         "description": "VIEFLIX \u2013 phim Vietsub v\u00e0 thuy\u1ebft minh",
         "url": "https://raw.githubusercontent.com/liaoliaofun/Cs3Film/refs/heads/main/VIEFLIX.cs3",
