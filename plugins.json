@@ -22,23 +22,23 @@
         "name": "MotPhim"
     },
     {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=phim.nguonc.com&sz=%size%",
+        "iconUrl": "https://www.google.com/s2/favicons?domain=nguonc.com&sz=%size%",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/liaoliaofun/PluginsCS3",
-        "fileSize": 43490,
-        "status": 1,
+        "fileSize": 17708,
+        "status": 0,
         "language": "vi",
         "authors": [
-            "NguonC Provider"
+            "Ngu\u1ed3n C"
         ],
         "tvTypes": [
             "Movie",
             "TvSeries"
         ],
-        "version": 1,
+        "version": -1,
         "internalName": "NguonC",
-        "description": "Nguồn C \u2013 phim Vietsub v\u00e0 thuy\u1ebft minh",
-        "url": "https://raw.githubusercontent.com/liaoliaofun/Cs3Film/refs/heads/main/NguonC.cs3",
+        "description": "Ngu\u1ed3n C - StreamC direct resolver",
+        "url": "https://raw.githubusercontent.com/liaoliaofun/PluginsCS3/builds/NguonC.cs3",
         "name": "NguonC"
      }
 ]
