@@ -42,23 +42,25 @@
         "name": "NguonC"
     },
     {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=motchillcy.im&sz=%size%",
+        "iconUrl": "https://vsmov.com/favicon.ico",
+        "fileHash": "sha256-7592f164eaa10df3d2efa61e40fb37519b43951d809d614b9133b21e3bf1ef18",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/liaoliaofun/PluginsCS3",
-        "fileSize": 21463,
+        "fileSize": 19171,
         "status": 1,
         "language": "vi",
         "authors": [
-            "motchill"
+            "VSMOV Plugin"
         ],
         "tvTypes": [
             "Movie",
-            "TvSeries"
+            "TvSeries",
+            "AsianDrama"
         ],
         "version": 1,
-        "internalName": "MotChillcyProvider",
-        "description": "MotChillcy movie and TV provider",
-        "url": "https://raw.githubusercontent.com/liaoliaofun/Cs3Film/refs/heads/main/MotChillcyProvider.cs3",
-        "name": "MotChillcyProvider"
+        "internalName": "VsmovPlugin",
+        "description": "Plugin xem phim t\u1eeb VSMOV (vsmov.com)",
+        "url": "https://raw.githubusercontent.com/liaoliaofun/Cs3Film/refs/heads/main/VsmovPlugin.cs3",
+        "name": "VsmovPlugin"
     }
 ]
