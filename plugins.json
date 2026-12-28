@@ -41,5 +41,26 @@
         "description": "Plugin xem phim t\u1eeb VSMOV (vsmov.com)",
         "url": "https://raw.githubusercontent.com/liaoliaofun/Cs3Film/refs/heads/main/VsmovPlugin.cs3",
         "name": "VsmovPlugin"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=nguonc.com&sz=%size%",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/liaoliaofun/PluginsCS3",
+        "fileSize": 33862,
+        "status": 1,
+        "authors": [
+            "Ngu\u1ed3n C"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Anime",
+            "Cartoon"
+        ],
+        "version": 1,
+        "internalName": "NguonC",
+        "description": "Ngu\u1ed3n C \u2013 API JSON v\u00e0 StreamC HLS resolver",
+        "url": "https://raw.githubusercontent.com/liaoliaofun/PluginsCS3/builds/NguonC.cs3",
+        "name": "NguonC"
     }
 ]
