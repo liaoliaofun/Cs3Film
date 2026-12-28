@@ -22,26 +22,6 @@
         "name": "MotPhim"
     },
     {
-        "iconUrl": "https://phim.nguonc.com/public/images/Logo/tv.png",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/liaoliaofun/PluginsCS3",
-        "fileSize": 25233,
-        "status": 1,
-        "language": "vi",
-        "authors": [
-            "Ngu\u1ed3n C"
-        ],
-        "tvTypes": [
-            "Movie",
-            "TvSeries"
-        ],
-        "version": 1,
-        "internalName": "NguonC",
-        "description": "Ngu\u1ed3n C - phim Vi\u1ec7t v\u00e0 StreamC direct resolver",
-        "url": "https://raw.githubusercontent.com/liaoliaofun/Cs3Film/refs/heads/main/NguonC.cs3",
-        "name": "NguonC"
-    },
-    {
         "iconUrl": "https://vsmov.com/favicon.ico",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/liaoliaofun/PluginsCS3",
