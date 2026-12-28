@@ -43,7 +43,6 @@
     },
     {
         "iconUrl": "https://vsmov.com/favicon.ico",
-        "fileHash": "sha256-7592f164eaa10df3d2efa61e40fb37519b43951d809d614b9133b21e3bf1ef18",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/liaoliaofun/PluginsCS3",
         "fileSize": 19171,
