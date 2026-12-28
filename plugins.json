@@ -56,7 +56,7 @@
             "TvSeries",
             "AsianDrama"
         ],
-        "version": 2,
+        "version": 5,
         "internalName": "VsmovPlugin",
         "description": "Plugin xem phim t\u1eeb VSMOV (vsmov.com)",
         "url": "https://raw.githubusercontent.com/liaoliaofun/Cs3Film/refs/heads/main/VsmovPlugin.cs3",
