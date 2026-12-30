@@ -43,7 +43,7 @@
         "name": "VsmovPlugin"
     },
     {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=nguonc.com&sz=%size%",
+        "iconUrl": "https://www.google.com/s2/favicons?domain=phim.nguonc.com&sz=%size%",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/liaoliaofun/PluginsCS3",
         "fileSize": 33862,
@@ -60,7 +60,29 @@
         "version": 1,
         "internalName": "NguonC",
         "description": "Ngu\u1ed3n C \u2013 API JSON v\u00e0 StreamC HLS resolver",
-        "url": "https://raw.githubusercontent.com/liaoliaofun/PluginsCS3/builds/NguonC.cs3",
+        "url": "https://raw.githubusercontent.com/liaoliaofun/Cs3Film/refs/heads/main/NguonC.cs3",
         "name": "NguonC"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=kkphim.com&sz=%size%",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/liaoliaofun/PluginsCS3",
+        "fileSize": 22485,
+        "status": 1,
+        "language": "vi",
+        "authors": [
+            
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Anime",
+            "AsianDrama"
+        ],
+        "version": 1,
+        "internalName": "KKPhim",
+        "description": "Plugin xem phim t\u1eeb KKPhim (h\u1ed7 tr\u1ee3 catalog Phim m\u1edbi c\u1eadp nh\u1eadt v1 + fallback)",
+        "url": "https://raw.githubusercontent.com/liaoliaofun/Cs3Film/refs/heads/main/KKPhim.cs3",
+        "name": "KKPhim"
     }
 ]
